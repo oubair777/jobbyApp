@@ -1,0 +1,97 @@
+.jobItem {
+  background-color: #272727;
+  padding: 20px;
+  width: 90%;
+  margin: 20px auto;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.linkContent {
+  text-decoration: none;
+}
+
+.diplayOrder {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.logoImage {
+  width: 50px;
+  height: 50px;
+  margin-right: 16px;
+}
+
+.jobTitle {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+}
+
+.star {
+  color: #fbbf24;
+  margin-right: 6px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+
+.location {
+  display: flex;
+  gap: 16px;
+}
+
+.mdLocation,
+.briefCase {
+  color: #ffffff;
+  margin-right: 6px;
+}
+
+.jobText {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.descriptionHeading {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+hr {
+  border: 1px solid #475569;
+  margin: 16px 0;
+}
+.jobDescription {
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+@media screen and (max-width: 767px) {
+  .jobItem {
+    width: 95%;
+    padding: 16px;
+  }
+
+  .details {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .location {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

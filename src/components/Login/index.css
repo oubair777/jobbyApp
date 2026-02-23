@@ -1,0 +1,74 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+label {
+  color: white;
+  font-size: 10px;
+}
+input {
+  background-color: transparent;
+  border: 1px solid #2c364c;
+  padding: 10px;
+}
+.err-msg {
+  color: red;
+  margin: 5px;
+  font-size: 10px;
+}
+.login-inputs {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 30px;
+  background-color: #272727;
+  height: 350px;
+  width: 350px;
+  border-radius: 5px;
+}
+.website-logo {
+  width: 150px;
+
+  margin-bottom: 20px;
+}
+.login-btn {
+  background-color: #6366f1;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.logo-image {
+  display: flex;
+  justify-content: center;
+}
+@media (max-width: 767px) {
+  .login-inputs {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: #272727;
+    height: 200px;
+    width: 180px;
+  }
+  .website-logo {
+    width: 80px;
+  }
+  input {
+    padding: 3px;
+    margin: 3px;
+    color: white;
+  }
+  .login-btn {
+    margin-top: 5px;
+    padding: 4px;
+    font-size: 7px;
+  }
+  label,
+  input {
+    font-size: 7px;
+  }
+}
